@@ -73,9 +73,15 @@ Privacy staat centraal bij de ontwikkeling van GNM-Boekhouden.
 
 ## Downloaden
 
-**GNM-Boekhouden 1.0.0 – Local**
+**GNM-Boekhouden 1.0.1 – Local**
 
-De eerste officiële Windows-release wordt momenteel voorbereid voor publicatie.
+Beschikbaar voor Windows.
+
+[⬇ Download GNM-Boekhouden](https://github.com/GNM-Productions/GNM-Boekhouden-Public-Releases/releases/latest)
+
+Gratis te gebruiken, zonder verplicht account.
+
+Dit is de eerste openbare versie. Feedback en bugmeldingen zijn welkom.
 
 ## Installatie
 
